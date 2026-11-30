@@ -126,6 +126,7 @@ I have served as an Area Chair, program committee member, and reviewer for the f
 
 **Area Chair**
 - International Conference on Learning Representations (**ICLR 2027**)
+- International Conference on Machine Learning (**ICML 2027**)
 
 **Program Committee Member / Reviewer**
 - Conference on Neural Information Processing Systems (**NeurIPS 2022–2025**)
